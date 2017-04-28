@@ -8,6 +8,6 @@ The layer we will develop here will do very little.
 
 Make sure to complete the "hello-world" tutorial before starting this one.
 
-# Create the "layers" working space
+# Create the "layers", "charms" and "interfaces" working directories.
 
-    mkdir -p ~/git/juju/layers
+    mkdir -p ~/git/juju/{layers,charms,interfaces}
