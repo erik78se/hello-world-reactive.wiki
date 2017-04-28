@@ -23,6 +23,7 @@ Make sure to complete the "hello-world" tutorial before starting this one.
         charm-create flight-check
 
 * As we did in the hello-world tutorial, edit the README, metadata.yaml and create the hooks directory.
+
         cd ~/git/juju/layers/flight-check
         mkdir -p hooks
         cd hooks
@@ -30,5 +31,6 @@ Make sure to complete the "hello-world" tutorial before starting this one.
         chmod +x install start stop config-changed
 
 * Validate that our new layer charm flight-check is all good.
+
         cd ~/git/juju/layers/
         charm proof flight-check
