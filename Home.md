@@ -8,6 +8,12 @@ The layer we will develop here will do very little.
 
 Make sure to complete the "hello-world" tutorial before starting this one.
 
-# Create the "layers", "charms" and "interfaces" working directories.
+# Setup a fresh workspace
 
-    mkdir -p ~/git/juju/{layers,charms,interfaces}
+* Create the needed directories 
+  mkdir -p ~/git/juju/{layers,charms,interfaces}
+
+* Clone the hello-world charm into your 'charms' directory. We are going to continue on this charm.
+  cd ~/git/juju/charms
+  git clone git@github.com:erik78se/hello-world.git
+  
