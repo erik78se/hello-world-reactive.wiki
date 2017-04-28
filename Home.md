@@ -1,10 +1,8 @@
-Welcome to the layer-hello-world wiki!
-
 This tutorial covers basics of developing a juju charm with a "base layer".
 
-A "base layer" (as I interpret it) is a charm that holds some common functionality, perhaps package installations you normally use or deploys code common to all your applications in charms you develop.
+A base layer is a kind of juju charm that could hold common functionality to many charms, perhaps package installations, deploys common code or simply performs actions you tend to repeat over many charms. It helps you repeat code which is nasty.
 
-The layer we will develop here will do very little.
+The layer will check that the package 'zip' is installed and if it is, write a log message with that information.
 
 Make sure to complete the "hello-world" tutorial before starting this one.
 
@@ -16,4 +14,8 @@ Make sure to complete the "hello-world" tutorial before starting this one.
 * Clone the hello-world charm into your 'charms' directory. We are going to continue on this charm.
   cd ~/git/juju/charms
   git clone git@github.com:erik78se/hello-world.git
+
+* Create a new charm in the 'layers' directory. Name it 'flight-check'.
+  cd ~/git/juju/charms
+  charm-create flight-check
   
